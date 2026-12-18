@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="문화모아 — 공연·전시·영화·OTT">
+  <defs>
+    <clipPath id="sq"><rect width="64" height="64" rx="14"/></clipPath>
+    <linearGradient id="cur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8462a"/>
+      <stop offset="1" stop-color="#b8230c"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#sq)">
+    <rect width="64" height="64" fill="#17130e"/>
+    <!-- 무대 막(커튼) 발렌스 -->
+    <path d="M0 0h64v13c-5 10-16 10-21 0-5 10-16 10-21 0-5 10-16 10-22 0V0z" fill="url(#cur)"/>
+    <!-- 골드 별 (관심·하이라이트) -->
+    <path d="M32 24 35.64 33.98 46.27 34.36 37.90 40.92 40.82 51.14 32 45.2 23.18 51.14 26.10 40.92 17.73 34.36 28.36 33.98Z" fill="#f2c14e"/>
+    <!-- 골드 밑줄 -->
+    <rect x="15" y="55" width="34" height="4" rx="2" fill="#b98a2e"/>
+  </g>
+</svg>
