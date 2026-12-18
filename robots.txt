@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 # posters/ · og-image.png 등 화면을 그리는 데 쓰는 파일은 막지 않습니다.
 
-Sitemap: https://yeoby1224.github.io/korea-culture-moa/sitemap.xml
+Sitemap: https://culture.yeobylab.com/sitemap.xml

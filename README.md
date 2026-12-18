@@ -6,7 +6,7 @@
 **카드 ↔ 한 줄 목록** 보기로 전환하며 행사별 **관심(★)을 브라우저에 저장**하는 정적 웹사이트입니다.
 빌드 도구 없이 그대로 올리면 동작합니다. (데이터 기준일 2026-12-18, 731건)
 
-- 주소: https://yeoby1224.github.io/korea-culture-moa/
+- 주소: https://culture.yeobylab.com/
 - 행사 데이터와 포스터 스프라이트는 모두 `index.html` 안에 / `posters/` 폴더에 들어 있어 외부 API 없이 동작합니다.
 - 개인 저장값(관심 찜 `fav:<행사 id>`, 보기 방식 `culturemoa.view`)은 방문자 브라우저의 `localStorage`에만 저장됩니다.
 
